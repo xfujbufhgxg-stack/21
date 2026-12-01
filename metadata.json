@@ -1,0 +1,11 @@
+{
+  "name": "رقيب",
+  "description": "نظام رقابة وحضور وانصراف الموظفين مع لوحة تحكم لإدارتهم ومتابعة تقاريرهم",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
